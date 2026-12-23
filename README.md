@@ -31,3 +31,10 @@ The anti-kick option is off by default. If enabled, Instyx periodically brings a
 ## Platform
 
 Roblox process and window management requires Windows. Roblox behavior, small-window rendering, notification delivery, and anti-kick input should be validated on the user's Windows system with a live Roblox client.
+
+<img width="1917" height="1047" alt="image" src="https://github.com/user-attachments/assets/a985bbc0-9334-476e-b38c-b63d65d166d0" />
+
+<img width="1916" height="1045" alt="image" src="https://github.com/user-attachments/assets/8718660a-8b60-4f08-b9d8-2edb4e4da856" />
+
+<img width="1917" height="1045" alt="image" src="https://github.com/user-attachments/assets/6a5c5e4e-0ab1-47de-881a-ef7e1016b547" />
+
